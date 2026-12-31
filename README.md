@@ -14,14 +14,14 @@ x install TencentDB-Agent-Memory
 
 ## Code insight
 
-Total: **218,153** lines of code across **1123** files in the top 5 languages.
+Total: **219,967** lines of code across **1129** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 171,502 | 50,390 | 20,468 | 938 |
-| Tsx | 17,799 | 2,301 | 1,073 | 98 |
+| TypeScript | 172,758 | 50,414 | 20,595 | 942 |
+| Tsx | 18,276 | 2,305 | 1,104 | 100 |
 | Python | 7,953 | 454 | 1,292 | 22 |
-| Css | 7,115 | 710 | 1,141 | 29 |
+| Css | 7,194 | 711 | 1,156 | 29 |
 | Sh | 6,746 | 1,342 | 1,011 | 36 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **218,153** lines of code across **1123** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.4` (2026-11-19)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 31,746 · **Forks**: 3,145 · **Open issues**: 602 · **Contributors**: 54
+- **Stars**: 31,759 · **Forks**: 3,147 · **Open issues**: 608 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 151 · **Open PRs**: 508 · **Closed issues**: 403 · **Open issues**: 199 · **Commits**: 103
+- **Releases**: 23 · **Merged PRs**: 155 · **Open PRs**: 517 · **Closed issues**: 403 · **Open issues**: 205 · **Commits**: 107
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for TencentDB-Agent-Memory lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:28:32Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:27:34Z._
