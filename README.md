@@ -37,22 +37,22 @@ Total: **219,967** lines of code across **1129** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 31,759 · **Forks**: 3,147 · **Open issues**: 608 · **Contributors**: 54
+- **Stars**: 31,773 · **Forks**: 3,151 · **Open issues**: 611 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 155 · **Open PRs**: 517 · **Closed issues**: 403 · **Open issues**: 205 · **Commits**: 107
+- **Releases**: 23 · **Merged PRs**: 155 · **Open PRs**: 527 · **Closed issues**: 404 · **Open issues**: 207 · **Commits**: 107
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-05 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-10 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-11 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for TencentDB-Agent-Memory lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:27:34Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:02:38Z._
